@@ -1,0 +1,7 @@
+Defensive copying in records
+
+A record makes its component fields final, but a mutable list inside it can still change. Take a snapshot at the boundary. A shallow copy is sufficient here because String elements are immutable.
+
+Build a Team record whose membership does not change when the original list grows. Return the team size.
+
+Use a compact constructor. An unmodifiable view of the original list would still reflect later changes.

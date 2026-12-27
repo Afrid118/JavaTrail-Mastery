@@ -1,0 +1,7 @@
+Overflow before widening
+
+Java chooses an arithmetic type from the operands. Assigning an int product to a long happens after multiplication, so a large product may already have wrapped. Promote one operand before multiplying.
+
+Compute the square of any int, including Integer.MIN_VALUE, without losing information.
+
+The square of the smallest int fits in a signed long. Test the values immediately around 46340.

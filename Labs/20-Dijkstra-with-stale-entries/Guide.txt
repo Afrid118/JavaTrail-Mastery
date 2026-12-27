@@ -1,0 +1,7 @@
+Dijkstra with stale entries
+
+With nonnegative weights, the smallest unsettled distance can be finalized. A priority queue may contain old distances for the same vertex. Skip a queued entry if a better route is already known.
+
+Find the shortest distance from 0 to 2. Edges are 0→1 costing 2, 1→2 costing 3 and 0→2 costing direct, between 0 and 100. Use a priority queue.
+
+Relax only strict improvements. The graph has two possible routes, so compare the algorithm with min(direct, 5).

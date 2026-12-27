@@ -1,0 +1,15 @@
+TripSplit • settlement engine
+
+Build a settlement plan for a trip. Compute each share in paise, then subtract it from that traveler’s payment. Positive balances are creditors and negative balances are debtors. A transfer clears at least one balance, so a two-pointer scan terminates. This deterministic plan does not guarantee the minimum number of transfers.
+
+Split nonnegative payments in paise across a nonempty group. Give leftover paise to the earliest indices. Match debtors and creditors in index order. Format each payment as debtor->creditor=paise separated by a comma and space, or return settled.
+
+Write share allocation first and test totals. Then test signed balances. Finally match the first debtor and creditor and move the smaller outstanding amount.
+
+Reject empty groups and negative payments. Test payments near Integer.MAX_VALUE.
+
+Write a share function and verify that the largest and smallest share differ by at most one paisa.
+
+Replay every transfer on the original balances. Assert that all final balances are zero.
+
+Build a command-line menu for names and expenses. Export the payment plan and document your rounding policy.

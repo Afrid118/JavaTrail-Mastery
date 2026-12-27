@@ -1,0 +1,7 @@
+Collectors and duplicate keys
+
+A two-argument toMap collector rejects duplicate keys. Define a merge operation when repeated keys are valid. Addition combines partial totals regardless of partition boundaries for these small integer values.
+
+Aggregate two tea transactions with units 2 and extra using a collector. Return the total.
+
+Use a record for one sale and provide the third argument of toMap.

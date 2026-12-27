@@ -1,0 +1,7 @@
+Binary search for a lower bound
+
+Keep a half-open interval [lo, hi). Every index below lo is too small. Every valid index at or above hi already satisfies the threshold. Each iteration shrinks the uncertain region until both boundaries meet.
+
+Find the first index with value at least target in [1,3,3,7,9]. Return the length if none qualifies.
+
+Use hi = length and never index hi directly. Show why lo increases or hi decreases at every step.

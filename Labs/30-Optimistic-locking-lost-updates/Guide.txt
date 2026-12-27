@@ -1,0 +1,7 @@
+Optimistic locking & lost updates
+
+Versioned updates compare a supplied version with the current version before applying a write. A database can implement this with UPDATE ... WHERE id = ? AND version = ?. Check the affected row count and handle conflicts explicitly.
+
+Model a conditional credit of ten on balance 90 at version 3. Return balance/version after a match or conflict on mismatch.
+
+Use an immutable snapshot for this simulation. A real database comparison and update must be atomic.

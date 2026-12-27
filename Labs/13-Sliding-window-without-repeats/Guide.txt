@@ -1,0 +1,7 @@
+Sliding window without repeats
+
+Maintain a window in which every character appears once. When a duplicate appears, move the left boundary past its previous occurrence. Never move it backwards. Each character is processed once with expected constant-time map operations.
+
+Return the length of the longest substring without repeated characters in an ASCII string. Target expected O(n) time.
+
+Store the latest position, not a frequency. The inclusive window length is right − left + 1.

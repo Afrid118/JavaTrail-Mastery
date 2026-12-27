@@ -1,0 +1,7 @@
+Transaction boundaries & rollback
+
+A transfer has one business outcome. Stage both changes and publish them together only when every operation succeeds. In JDBC, disable auto-commit on the connection, commit after both writes and roll back on failure.
+
+Model a transfer from 80/20. Reject nonpositive amounts, insufficient funds and a destination above 70. Return committed balances separated by a slash.
+
+Create one replacement record after validating both effects. Test the invariant that total balance stays 100.

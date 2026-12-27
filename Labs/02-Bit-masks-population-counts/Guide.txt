@@ -1,0 +1,7 @@
+Bit masks & population counts
+
+In two’s complement, subtracting one flips the lowest set bit and all lower zeros. AND with the old word removes exactly that bit. Each iteration does useful work even for sparse words.
+
+Count the one bits in an int without converting it to text or calling bitCount.
+
+A negative value still has a finite 32-bit representation. A positive-only loop condition fails for it.

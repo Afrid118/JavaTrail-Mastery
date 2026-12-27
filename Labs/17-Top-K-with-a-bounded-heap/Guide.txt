@@ -1,0 +1,7 @@
+Top K with a bounded heap
+
+Keep only the k largest items seen so far. The smallest retained item is the threshold for the next candidate. Inserting and trimming costs O(log k) per item for k above one, with O(k) auxiliary storage.
+
+Find the kth largest occurrence among 4,9,2,9,7 with duplicates counted. Reject invalid k.
+
+Use a min-heap. Remove its minimum only when size exceeds k. Iteration order is not a sorted view.

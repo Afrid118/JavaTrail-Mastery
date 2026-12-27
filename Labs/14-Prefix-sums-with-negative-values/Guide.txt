@@ -1,0 +1,7 @@
+Prefix sums with negative values
+
+Two prefix sums that differ by k enclose a subarray with sum k. Count earlier prefixes with the required value before inserting the current prefix. This works even when negative values make the running sum decrease.
+
+Count nonempty contiguous subarrays with sum k in expected O(n) time. Include negative values and duplicates.
+
+Initialize the map with one empty prefix. Store frequencies because several earlier prefixes may have the same sum.

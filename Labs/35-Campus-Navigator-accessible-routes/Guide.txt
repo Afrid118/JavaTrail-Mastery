@@ -1,0 +1,15 @@
+Campus Navigator • accessible routes
+
+Model a campus as a weighted graph. A route through stairs can be shorter but inaccessible. Exclude disallowed edges before relaxing distances, then retain the predecessor of every improved vertex. Reconstruct the actual route from destination back to source.
+
+Find a fastest Gate-to-Lab route. Gate→Stairs takes 2 minutes and Stairs→Lab takes 2. Gate→Lift takes liftTime from 1 to 100 and Lift→Lab takes 1. Exclude stairs when accessible is true. Prefer stairs on a tie. Return slash-separated names, a space and total minutes.
+
+Use records for edges and queued visits. Keep the first predecessor on equal distance. Extend the app to read rooms from a file and handle disconnected routes.
+
+Represent each corridor, lift and stair connection as an edge. Sketch the graph before writing code.
+
+Test lift times 1, 3 and 6 with both accessibility settings. Verify the tie rule.
+
+Remove a connection, then implement an explicit unreachable result when both routes are removed.
+
+Read a campus map from CSV. Keep room labels separate from node IDs and print door-to-door directions.

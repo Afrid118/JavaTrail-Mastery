@@ -1,0 +1,7 @@
+Lazy Optional fallbacks
+
+Arguments to orElse are evaluated before the call. orElseGet accepts a supplier and calls it only for an empty Optional. This matters when a fallback opens a file or performs a costly lookup.
+
+Count how often a fallback supplier runs for one nullable string. Empty text counts as present.
+
+Put the increment inside the supplier. Compare orElseGet(fallback) with orElse(fallback.get()).

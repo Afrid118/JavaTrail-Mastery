@@ -1,0 +1,7 @@
+Comparator consistency in TreeSet
+
+TreeSet treats compare(a,b) == 0 as a duplicate. Sorting by length alone can silently drop different words of the same length. Add a deterministic tie-breaker.
+
+Sort unique words by length, then alphabetically. Insert cat and the supplied word. Return the size.
+
+Compose comparators with thenComparing. Do not subtract lengths when a comparison API is available.

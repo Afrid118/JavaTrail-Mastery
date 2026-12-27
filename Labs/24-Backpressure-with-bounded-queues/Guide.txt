@@ -1,0 +1,7 @@
+Backpressure with bounded queues
+
+When a producer is faster than a consumer, unbounded buffering can exhaust memory. A bounded queue makes overload visible. offer reports a full buffer immediately, while put waits for space.
+
+Offer sequential requests to an empty two-slot buffer without a consumer. Count the rejected requests without blocking.
+
+Test exactly two requests and one more than capacity. Decide when a real service should reject, retry or wait.

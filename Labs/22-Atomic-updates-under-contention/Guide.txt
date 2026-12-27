@@ -1,0 +1,7 @@
+Atomic updates under contention
+
+A volatile read followed by a write is still two operations. Two workers may read the same value and overwrite one another. AtomicInteger combines the update into one atomic operation. Joining both workers ensures the final read occurs after their work.
+
+Run two virtual threads, each performing rounds increments of a shared counter. Return the exact total after both finish.
+
+Use startVirtualThread and join both handles. Repeat the test under load and explain why a passing run alone cannot prove race freedom.

@@ -1,0 +1,7 @@
+Lock ordering and transfers
+
+If two transfers acquire the same pair of locks in opposite orders, each can wait for the other forever. Always acquire accounts in ascending ID order, independent of the transfer direction. Protect validation and both writes together.
+
+Start two concurrent attempts to move amount from account zero to one. Both start with 100. Reject nonpositive or unaffordable transfers. Return account zero’s final balance.
+
+Protect the check and updates in the same critical section. Verify the total stays 200 after joining.

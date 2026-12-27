@@ -1,0 +1,7 @@
+Time zones and daylight saving
+
+A calendar day and a duration of 24 hours can differ. A ZonedDateTime uses local rules for plusDays. Convert the endpoints to instants when measuring elapsed time across a clock change.
+
+Calculate elapsed hours between two consecutive local midnights in New York for the supplied ISO date.
+
+Use the region zone, not a fixed UTC offset. Convert both endpoints to Instant before measuring.

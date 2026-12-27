@@ -1,0 +1,7 @@
+CompletableFuture recovery
+
+An exception in a transformation completes its dependent stage exceptionally. exceptionally translates failure into a replacement value. Keep recovery narrow in real services so unexpected failures are observable.
+
+Parse a string and divide 100 by it using dependent stages. Recover to −1 for parsing or arithmetic failure.
+
+Attach recovery after both operations. A future that is already complete can run non-async stages on the caller thread.

@@ -1,0 +1,7 @@
+LRU cache with access order
+
+Least recently used eviction depends on reads as well as writes. A LinkedHashMap configured for access order moves a successful lookup to the newest end. Ordinary insertion order does not.
+
+Implement a capacity-two cache. Insert A and B, read the argument, insert C, evict if needed, then return keys oldest first.
+
+Use the three-argument constructor with accessOrder enabled. Each operation has expected constant time before formatting.

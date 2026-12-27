@@ -1,0 +1,7 @@
+Keyset pagination
+
+With a unique ascending key, a cursor can identify the last item delivered. Request the first page of keys strictly greater than that cursor. With an index, a database can seek to the cursor rather than scan a large offset.
+
+Return up to two IDs after a given cursor in [2,4,7,10,12], joined by commas. Return empty text if no items remain.
+
+Use a strict comparison before limit. The in-memory demonstration scans the list. A matching database index can avoid this scan.

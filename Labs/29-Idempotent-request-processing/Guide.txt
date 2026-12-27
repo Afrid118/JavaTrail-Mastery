@@ -1,0 +1,7 @@
+Idempotent request processing
+
+A timeout can make a client resend a successful request. Keep a stable request ID and apply each logical action once. A local set models this rule within one process. A durable service must commit the ID and effect together.
+
+Credit ten units once per distinct comma-separated request ID. Assume well-formed nonempty IDs and a single thread.
+
+Use the return value of Set.add. For production, consider what happens if the service crashes between credit and recording the ID.

@@ -1,0 +1,7 @@
+Type erasure & runtime checks
+
+At runtime, an ArrayList generally does not retain the element type supplied by the caller. Pass a Class token when a method must check the runtime type of an individual value.
+
+Check whether a supplied Object is a String using a runtime type token. Return false for null.
+
+Use Class.isInstance. A direct call to x.getClass() would fail for null.

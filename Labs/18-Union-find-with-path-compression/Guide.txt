@@ -1,0 +1,7 @@
+Union–find with path compression
+
+Represent each connected component by a root. A union joins different roots. Path halving shortens future searches by linking nodes to grandparents. With union by size, the amortized cost is nearly constant.
+
+Count components in an undirected graph on vertices zero through three. Include isolated vertices.
+
+Start at four. Find both roots, attach the smaller tree and update its new root size.

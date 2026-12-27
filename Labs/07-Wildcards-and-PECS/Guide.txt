@@ -1,0 +1,7 @@
+Wildcards and PECS
+
+A List<Integer> is not a List<Number>. A producer with an upper bound can supply a Number. A consumer with a lower bound can safely accept Number values. Choose the narrowest contract callers need.
+
+Copy n and n + 1 from an upper-bounded list into a lower-bounded list. Return the number copied.
+
+Producer extends, consumer super. Try adding an Integer to src and explain the compiler error.

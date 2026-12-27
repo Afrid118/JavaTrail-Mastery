@@ -1,0 +1,7 @@
+Unicode & surrogate pairs
+
+String indices count UTF-16 code units. Some symbols occupy two units. A code point count combines a valid surrogate pair, while a displayed grapheme can still contain several code points.
+
+Count code points across the entire string. Handle an empty string and supplementary characters.
+
+Use the exclusive end index in UTF-16 units. Compare your result with length().

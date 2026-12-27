@@ -1,0 +1,7 @@
+0/1 knapsack in one dimension
+
+Let dp[c] be the best value using at most capacity c. Scan capacities downward for each item so dp[c − weight] still refers to the previous item set. An upward scan could spend the same item twice.
+
+Maximize value for nonnegative capacity with weights [2,3,4] and values [4,5,7]. Use each item at most once and O(capacity) space.
+
+For each capacity compare skipping with taking. Try capacity four to expose accidental repeated use.

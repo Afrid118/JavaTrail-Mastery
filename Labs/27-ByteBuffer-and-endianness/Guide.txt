@@ -1,0 +1,7 @@
+ByteBuffer and endianness
+
+Network protocols must agree on byte order. A buffer uses position and limit to distinguish bytes already written from bytes available for reading. flip prepares a filled region for reading without reversing its bytes.
+
+Write an unsigned 16-bit value in big-endian order and read it in little-endian order. Return an unsigned integer.
+
+Use Short.toUnsignedInt after reading. Without it, a high sign bit would yield a negative result.

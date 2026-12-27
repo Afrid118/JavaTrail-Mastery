@@ -1,0 +1,7 @@
+Exact currency and rounding
+
+Use BigDecimal constructed from decimal text to preserve the intended amount. Some divisions do not terminate in decimal representation. Specify the result scale and a rounding policy at the business boundary.
+
+Return a one-third display estimate as decimal text with two places and HALF_UP rounding.
+
+Use a string constructor and divide with explicit scale. This is a display estimate, not a final allocation.

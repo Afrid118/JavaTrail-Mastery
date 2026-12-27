@@ -1,0 +1,7 @@
+Value equality & hash collisions
+
+Two unequal keys may share a hash. A hash table uses the hash to narrow the search, then compares keys for equality. Equal keys must have equal hashes and should keep stable equality while stored.
+
+Insert Aa and a supplied key into a map. Return the number of distinct keys.
+
+Do not count distinct hash codes. Test separately allocated strings with equal content.

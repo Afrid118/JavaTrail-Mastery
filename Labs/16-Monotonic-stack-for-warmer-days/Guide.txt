@@ -1,0 +1,7 @@
+Monotonic stack for warmer days
+
+Keep indices of days waiting for a strictly warmer temperature. The stack holds nonincreasing temperatures from bottom to top. A warmer day resolves every cooler day on top. Each index enters and leaves at most once.
+
+Return the days until a strictly warmer temperature for each position, formatted with Arrays.toString. Use zero if no warmer day exists.
+
+Pop while the current temperature is greater. Equal values must stay on the stack.

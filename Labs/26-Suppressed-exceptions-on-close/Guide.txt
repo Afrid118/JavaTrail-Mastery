@@ -1,0 +1,7 @@
+Suppressed exceptions on close
+
+Try-with-resources preserves the exception from the body when close also fails. Closing failures appear as suppressed exceptions. If the body succeeds, a closing failure can become the primary error.
+
+Simulate body failure in modes 0 and 2 and close failure in modes 1 and 2. Return the primary message, a slash and the suppressed count.
+
+Use a local AutoCloseable class. Inspect getSuppressed() in the catch block.

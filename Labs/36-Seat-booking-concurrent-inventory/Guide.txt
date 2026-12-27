@@ -1,0 +1,15 @@
+Seat booking • concurrent inventory
+
+Build the critical section of a ticket service. Multiple callers may retry the same booking ID. The check for duplicates, the capacity test and the reservation must occur under the same lock. The winning identities can vary by schedule, while the count is predictable.
+
+Launch one virtual thread per nonempty comma-separated booking ID. Enforce a nonnegative capacity and at most one seat per ID. Wait for every worker and return the booking count.
+
+Start with a synchronized method on one shared inventory. Repeat each scenario many times. For multiple server instances, design a database transaction with a uniqueness rule.
+
+Implement a sequential reference result as the smaller of capacity and distinct IDs.
+
+Use one shared inventory. Verify zero capacity, duplicate IDs and oversubscribed runs.
+
+Repeat a contested run 100 times. Check counts without relying on which worker wins.
+
+Design a persistent reservation table and explain how a unique constraint and transaction protect retries across processes.

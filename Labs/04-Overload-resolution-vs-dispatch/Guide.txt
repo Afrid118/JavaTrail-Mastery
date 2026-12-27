@@ -1,0 +1,7 @@
+Overload resolution vs dispatch
+
+Overloading uses the declared argument type at compile time. Overriding dispatches the chosen signature on the runtime receiver. Treat these as two separate decisions.
+
+Implement the two overloads and one override. Return the result selected by the boolean flag.
+
+Draw a table of the two signatures and mark which one Child overrides.
